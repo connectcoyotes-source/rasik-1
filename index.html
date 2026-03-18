@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>American Block</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background:#ffffff;
+}
+
+/* TOP BAR */
+.top-bar{
+    background:#0A3D91;
+    color:#fff;
+    font-size:14px;
+    padding:10px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.top-bar span{
+    margin-right:20px;
+}
+
+/* NAVBAR */
+.navbar{
+    background:#fff;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 3px 8px rgba(0,0,0,0.08);
+}
+
+.logo{
+    font-size:32px;
+    font-weight:800;
+    color:#0A3D91;
+}
+
+.logo span{
+    display:block;
+    font-weight:700;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+.nav-links li{
+    font-size:14px;
+    font-weight:500;
+    color:#333;
+    cursor:pointer;
+}
+
+.nav-links li:hover{
+    color:#0A3D91;
+}
+
+/* HERO SECTION */
+.hero{
+    padding:80px 8%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    min-height:85vh;
+}
+
+.hero-left{
+    flex:1;
+}
+
+.hero-left h1{
+    font-size:80px;
+    line-height:1.1;
+    font-weight:700;
+    color:#444;
+}
+
+.hero-left h1 span{
+    font-weight:800;
+    color:#0A3D91;
+}
+
+.hero-left .dot{
+    color:#0A3D91;
+}
+
+/* HERO RIGHT IMAGE EFFECT */
+.hero-right{
+    flex:1;
+    position:relative;
+    display:flex;
+    justify-content:center;
+}
+
+.image-stack{
+    position:relative;
+    width:450px;
+    height:420px;
+}
+
+.image-stack img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    position:absolute;
+}
+
+/* Blue overlay */
+.image-stack img{
+    filter: grayscale(100%) contrast(100%) brightness(40%) sepia(100%) hue-rotate(180deg) saturate(600%);
+}
+
+/* SERVICES SECTION */
+
+.services{
+    padding:60px 8%;
+    background:#f5f9ff;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.service-box{
+    position:relative;
+    height:320px;
+    display:flex;
+    align-items:center;
+    padding:40px;
+    overflow:hidden;
+}
+
+.red-box{
+    background:linear-gradient(rgba(10,61,145,0.95), rgba(10,61,145,0.95));
+}
+
+.light-box{
+    background:#ffffff;
+    color:#222;
+}
+
+.service-box h2{
+    font-size:42px;
+    font-weight:600;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.btn{
+    padding:12px 24px;
+    font-size:14px;
+    font-weight:500;
+    text-decoration:none;
+    display:inline-block;
+}
+
+.red-btn{
+    background:#0A3D91;
+    color:#fff;
+}
+
+.dark-btn{
+    background:#062B66;
+    color:#fff;
+}
+
+.btn:hover{
+    opacity:0.85;
+}
+
+/* TESTIMONIAL SECTION */
+
+.testimonial-section{
+    display:flex;
+    min-height:520px;
+}
+
+.testimonial-left{
+    flex:1;
+    background:url('client-bg.jpg') center/cover no-repeat;
+    position:relative;
+    display:flex;
+    align-items:center;
+    padding:80px;
+}
+
+.testimonial-left .overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.45);
+}
+
+.left-content{
+    position:relative;
+    color:#fff;
+    z-index:2;
+}
+
+.left-content h2{
+    font-size:52px;
+    font-weight:600;
+}
+
+.testimonial-right{
+    flex:1;
+    background:#0A3D91;
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    padding:80px;
+}
+
+.stars{
+    font-size:22px;
+    letter-spacing:5px;
+}
+
+.dots span{
+    width:12px;
+    height:12px;
+    background:#fff;
+    opacity:0.5;
+    display:inline-block;
+    border-radius:50%;
+    margin-right:8px;
+}
+
+.dots span.active{
+    opacity:1;
+}
+
+/* LATEST NEWS */
+
+.latest-news{
+    padding:80px 8%;
+    background:#ffffff;
+    text-align:center;
+}
+
+.news-title{
+    font-size:48px;
+    font-weight:600;
+    margin-bottom:50px;
+    color:#0A3D91;
+}
+
+.news-card{
+    background:#f5f9ff;
+    padding:35px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+.linkedin-icon{
+    background:#0A3D91;
+    color:#fff;
+}
+
+.news-btn{
+    background:#0A3D91;
+    color:#fff;
+    padding:14px 40px;
+    font-size:16px;
+    text-decoration:none;
+}
+
+/* FOOTER */
+
+.footer{
+    background:#062B66;
+    color:#fff;
+}
+
+.footer-bottom{
+    background:#0A3D91;
+    text-align:center;
+    padding:18px;
+    font-size:16px;
+    color:#fff;
+}
+
+</style>
+</head>
+<body>
+<div class="top-bar">
+    <div>
+        <span>📞 Toll Free - 1-800-572-9087</span>
+    </div>
+    <div>
+        <span>✉ sales@americanblock.com</span>
+        <span>in</span>
+    </div>
+</div>
+<style>
+/* NEW NAV STYLE */
+
+.nav{
+    display:flex;
+    align-items:center;
+    gap:35px;
+}
+
+.nav a{
+    text-decoration:none;
+    font-size:14px;
+    font-weight:500;
+    color:#333;
+    transition:0.3s;
+}
+
+.nav a:hover{
+    color:#0A3D91;
+}
+
+/* Contact Button Style */
+.nav .contact{
+    background:#0A3D91;
+    color:#fff;
+    padding:10px 18px;
+    border-radius:25px;
+    font-weight:600;
+}
+
+.nav .contact:hover{
+    background:#062B66;
+}
+/* Dropdown menu */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #ffffff;   /* White background */
+    min-width: 200px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.1);
+    z-index: 100;
+    top: 100%;
+    left: 0;
+    border-top: 3px solid #0A3D91;  /* Blue line */
+}
+
+/* Links inside dropdown */
+.dropdown-content a {
+    color: #333;
+    padding: 12px 20px;
+    text-decoration: none;
+    display: block;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+    font-size: 15px;
+}
+
+/* Hover effect */
+.dropdown-content a:hover {
+    background-color: #eef4ff;   /* Light blue background */
+    color: #0A3D91;              /* Blue text */
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* SHOW the menu when hovering over the container */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+</style>
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo"> SCUBE  <span></span></div>
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        
+        <div class="dropdown">
+            <a href="aboutus.html" class="dropbtn">ABOUT ▾</a>
+            <div class="dropdown-content">
+                <a href="certifications.html">Certifications</a>
+                
+                <a href="our customers.html">Our Customers</a>
+            </div>
+        </div>
+
+        <a href="services.html">Services</a>
+        <a href="contectus.html">Contact Us</a>
+        <a href="#" class="contact">+91 98765 43210</a>
+    </nav>
+</div>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-left">
+        <h1>
+            think<br>
+            <span>outside</span><br>
+            of the<br>
+            block<span class="dot">.</span>
+        </h1>
+    </div>
+
+    <div class="hero-right">
+        <div class="image-stack">
+            <!-- Replace image.jpg with your actual image -->
+            <img src="https://www.betterup.com/hs-fs/hubfs/Blog%20Images/thinking%20outside%20the%20box/team-brainstorming-at-desk-thinking-outside-the-box.jpg?width=1920&name=team-brainstorming-at-desk-thinking-outside-the-box.jpg" class="layer1">
+            <img src="https://www.betterup.com/hs-fs/hubfs/Blog%20Images/thinking%20outside%20the%20box/team-brainstorming-at-desk-thinking-outside-the-box.jpg?width=1920&name=team-brainstorming-at-desk-thinking-outside-the-box.jpg" class="layer2">
+            <img src="https://www.betterup.com/hs-fs/hubfs/Blog%20Images/thinking%20outside%20the%20box/team-brainstorming-at-desk-thinking-outside-the-box.jpg?width=1920&name=team-brainstorming-at-desk-thinking-outside-the-box.jpg" class="layer3">
+        </div>
+    </div>
+</section>
+<!-- SERVICES SECTION -->
+<section class="services">
+    <div class="service-grid">
+
+        <!-- 1. Drilling Equipment -->
+        <div class="service-box red-box">
+            <div class="content">
+                <h2>Drilling</h2>
+                <a href="#" class="btn dark-btn">Learn More</a>
+            </div>
+            <img src="C:\Users\j\Downloads\LOGO.jpeg" alt="Drilling Equipment" class="service-img right-img">
+        </div>
+
+        <!-- 2. Flow Line -->
+        <div class="service-box light-box">
+            <div class="content">
+                <h2>Flowline</h2>
+                <a href="#" class="btn red-btn">Learn More</a>
+            </div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaP5Yzgu4MXCtwMOGSqDBnSCfIPbuSSK5pVg&s" alt="Flow Line" class="service-img right-img">
+        </div>
+
+        <!-- 3. Well Servicing -->
+         <div class="service-box light-box">
+            <div class="content">
+                <h2>Wellservicing</h2>
+                <a href="#" class="btn red-btn">Learn More</a>
+            </div>
+            <img src="https://static.wixstatic.com/media/cb6985_5b21d3b71f624561a55bead9f707983f~mv2.png/v1/fill/w_300,h_225,al_c,q_85,enc_avif,quality_auto/cb6985_5b21d3b71f624561a55bead9f707983f~mv2.png">
+        </div>
+
+        <!-- 4. Repair & Service -->
+                 <div class="service-box light-box">
+            <div class="content">
+                <h2>Repair & Service</h2>
+                <a href="#" class="btn red-btn">Learn More</a>
+            </div>
+            <img src="https://t4.ftcdn.net/jpg/00/65/77/21/360_F_65772192_jm8MYL39Bp5pp90KlyGWrRgErYa70lZZ.jpg">
+        </div>
+    </div>
+</section>
+<!-- TESTIMONIAL SECTION -->
+<style>
+.testimonial-left{
+    position:relative;
+    width:40%;
+    min-height:350px;
+
+    background-image:url("https://static.wixstatic.com/media/cb6985_da7822a678584cf9b2742e69f678fffd~mv2.png/v1/fill/w_568,h_382,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/cb6985_da7822a678584cf9b2742e69f678fffd~mv2.png"); /* your image */
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* Dark overlay */
+
+.overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+}
+
+/* Text */
+
+.left-content{
+    position:relative;
+    color:#fff;
+    text-align:center;
+}
+
+.left-content h2{
+    font-size:36px;
+    font-weight:700;
+}
+</style>
+<section class="testimonial-section">
+
+    <!-- LEFT IMAGE SIDE -->
+    <div class="testimonial-left">
+        <div class="overlay"></div>
+        <div class="left-content">
+            <h2>From Our<br>Clients</h2>
+        </div>
+    </div>
+
+    <!-- RIGHT CONTENT SIDE -->
+    <div class="testimonial-right">
+        <div class="testimonial-content">
+
+            <div class="client-circle"></div>
+
+            <h3>Oklahoma Based Manufacturer on Drilling Rigs</h3>
+
+            <p>
+                "Our company has purchased many sheaves from American Block over the years. 
+                They are our primary vendor for sheaves. We receive our orders on time, 
+                per our drawings. When requested, the data books are supplied per our 
+                requirements as well."
+            </p>
+
+            <div class="stars">
+                ★ ★ ★ ★ ★
+            </div>
+
+        </div>
+
+        <div class="dots">
+            <span></span>
+            <span></span>
+            <span class="active"></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    </div>
+
+</section>
+<style>
+/* LATEST NEWS SECTION */
+
+.latest-news{
+    padding:80px 8%;
+    background:#f4f4f4;
+    text-align:center;
+}
+
+.news-title{
+    font-size:48px;
+    font-weight:600;
+    margin-bottom:50px;
+    color:#222;
+}
+
+.news-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:35px;
+    margin-bottom:50px;
+}
+
+.news-card{
+    background:#fff;
+    padding:35px;
+    text-align:left;
+    position:relative;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    min-height:280px;
+}
+
+.linkedin-icon{
+    position:absolute;
+    top:20px;
+    right:20px;
+    background:#0077b5;
+    color:#fff;
+    width:30px;
+    height:30px;
+    font-size:14px;
+    font-weight:600;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:4px;
+}
+
+.date{
+    display:block;
+    font-size:14px;
+    color:#777;
+    margin-bottom:15px;
+}
+
+.news-card p{
+    font-size:15px;
+    line-height:1.6;
+    margin-bottom:15px;
+    color:#333;
+}
+
+.hashtag{
+    color:#0047ff;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.hashtags-group a{
+    display:inline-block;
+    color:#0047ff;
+    font-size:14px;
+    margin-right:6px;
+    text-decoration:none;
+}
+
+.news-btn-wrapper{
+    text-align:center;
+}
+
+.news-btn{
+    background:#0A3D91;   /* Blue */
+    color:#fff;
+    padding:14px 40px;
+    font-size:16px;
+    text-decoration:none;
+    display:inline-block;
+    transition:0.3s;
+}
+
+.news-btn:hover{
+    background:#062B66;
+}
+/* RESPONSIVE */
+
+@media(max-width:992px){
+    .news-grid{
+        grid-template-columns:1fr;
+    }
+
+    .news-title{
+        font-size:36px;
+    }
+}
+</style>
+<!-- LATEST NEWS SECTION -->
+<section class="latest-news">
+
+    <h2 class="news-title">Latest News</h2>
+
+    <div class="news-grid">
+
+        <!-- Card 1 -->
+        <div class="news-card">
+            <div class="linkedin-icon">in</div>
+            <span class="date">December 4</span>
+            <p>
+                Globally positioned for diverse projects worldwide,
+                American Block excels in managing and completing
+                comprehensive overhaul initiatives for top drives,
+                iron roughnecks and more.
+            </p>
+            <a href="#" class="hashtag">#ThinkOutsideTheBlock</a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="news-card">
+            <div class="linkedin-icon">in</div>
+            <span class="date">November 27</span>
+            <p>
+                Thankful for the trust and partnerships that drive
+                American Block every day. To our employees, customers
+                and partners: Happy Thanksgiving!
+            </p>
+            <a href="#" class="hashtag">#ThinkOutsideTheBlock</a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="news-card">
+            <div class="linkedin-icon">in</div>
+            <span class="date">November 29</span>
+            <p>
+                Our flowline products are manufactured from the
+                highest grade of forged steel, surpassing industry
+                standards.<br><br>
+                Contact us at flowlinesales@americanblock.com to
+                learn how American Block can maximize the longevity
+                and value of your flowline systems.
+            </p>
+
+            <div class="hashtags-group">
+                <a href="#">#flowline</a>
+                <a href="#">#manufacturing</a>
+                <a href="#">#oilfield</a>
+                <a href="#">#oilfieldproducts</a>
+                <a href="#">#thinkoutsidetheblock</a>
+                <a href="#">#texas</a>
+                <a href="#">#permianbasin</a>
+                <a href="#">#houston</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="news-btn-wrapper">
+        <a href="#" class="news-btn">Learn More</a>
+    </div>
+
+</section>
+<style>
+/* FOOTER */
+
+.footer{
+    background:#062B66;   /* Dark Blue */
+    color:#fff;
+}
+
+.footer-container{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    padding:80px 8%;
+    gap:60px;
+}
+
+.footer-col h3{
+    font-size:26px;
+    font-weight:600;
+    margin-bottom:25px;
+}
+
+.footer-col ul{
+    list-style:none;
+    padding:0;
+}
+
+.footer-col ul li{
+    margin-bottom:15px;
+}
+
+.footer-col ul li a{
+    color:#d6e4ff;   /* Light Blue Text */
+    text-decoration:none;
+    font-size:15px;
+    position:relative;
+    padding-left:18px;
+    transition:0.3s;
+}
+
+/* Arrow before links */
+.footer-col ul li a::before{
+    content:"→";
+    position:absolute;
+    left:0;
+    color:#d6e4ff;
+}
+
+.footer-col ul li a:hover{
+    color:#ffffff;
+}
+
+/* Center Column */
+.center-col{
+    text-align:center;
+}
+
+.footer-logo{
+    margin-top:40px;
+    font-size:40px;
+    font-weight:700;
+    color:#ffffff;
+}
+
+.footer-logo span{
+    display:block;
+}
+
+/* Contact Section */
+.contact-item{
+    margin-bottom:18px;
+    font-size:15px;
+    color:#d6e4ff;   /* Light Blue */
+    line-height:1.6;
+}
+
+/* Bottom Blue Bar */
+.footer-bottom{
+    background:#0A3D91;   /* Primary Blue */
+    text-align:center;
+    padding:18px;
+    font-size:16px;
+    color:#fff;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+    .footer-container{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .center-col{
+        order:-1;
+    }
+}
+
+/* CONTACT COLUMN RIGHT ALIGN */
+.footer-col:last-child{
+    text-align:right;
+}
+
+.footer-col:last-child .contact-item{
+    text-align:right;
+}
+
+/* Optional: move icons to right side properly */
+.footer-col:last-child .contact-item{
+    display:flex;
+    justify-content:flex-end;
+    gap:10px;
+}
+</style>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Column 1 -->
+        <div class="footer-col">
+            <h3>Solutions</h3>
+            <ul>
+                <li><a href="#">Drilling Equipment</a></li>
+                <li><a href="#">Sheaves</a></li>
+                <li><a href="#">Flowlines</a></li>
+                <li><a href="#">Repair & Service</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer-col center-col">
+            <h3> SCUBE </h3>
+            <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">HSE/Quality</a></li>
+            </ul>
+
+            <div class="footer-logo">
+                SCUBE <span></span>
+            </div>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="footer-col">
+            <h3>Contact</h3>
+
+            <div class="contact-item">
+                📍 6311 Breen Road<br>
+                Houston, Texas 77086
+            </div>
+
+            <div class="contact-item">
+                📞 800-572-9087
+            </div>
+
+            <div class="contact-item">
+                ✉ sales@americanblock.com
+            </div>
+
+            <div class="contact-item">
+                in LinkedIn
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+        © 2026  SCUBE  – All Rights Reserved
+    </div>
+
+</footer>
+
+<!-- SAME HTML BODY AS YOUR ORIGINAL -->
+<!-- (I DID NOT CHANGE STRUCTURE, ONLY COLORS ABOVE) -->
+
+</body>
+</html>
